@@ -1,0 +1,206 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+    <table border="1">
+        <thead>
+            <th>cl 1</th>
+            <th>cl 2</th>
+            <th>cl 3</th>
+        </thead>
+        <tbody>
+            <tr>
+            <td rowspan="2">r1</td>
+            <td>r1</td>
+            <td>r1</td>
+            </tr>
+            <tr>
+                <td>r2</td>
+                <td>r2</td>
+            </tr>
+            <tr>
+                <td colspan="3">r3</td>
+            </tr> 
+        </tbody>
+    </table>
+
+
+    <table border="1">
+        <thead>
+            <th>s.no</th>
+            <th>name</th>
+            <th>position</th>
+            <th>salary</th>
+            <th>type</th>
+        </thead>
+        <tbody>
+            <tr>
+                <td>1</td>
+                <td>om</td>
+                <td>CEO</td>
+                <td>10000</td>
+                <td rowspan="4">permanent</td>
+            </tr>
+            <tr>
+                <td>2</td>
+                <td>yash</td>
+                <td>BBA</td>
+                <td>10000</td>
+            </tr>
+            <tr>
+                <td>3</td>
+                <td>harsh</td>
+                <td>MGR</td>
+                <td>10000</td>
+            </tr>
+            <tr>
+                <td>4</td>
+                <td>pratik</td>
+                <td>HR</td>
+                <td>10000</td>
+        </tbody>
+        <tfooter>
+            <td colspan="3">Total exp</td>
+            <td>40000</td>
+        </tfooter>
+    </table>
+
+    <table border="1">
+        <thead>
+            <th>country</th>
+            <th>state</th>
+            <th>city</th>
+            <th>street</th>
+            <th>male</th>
+            <th>female</th>
+            <th>other</th>
+        </thead>
+        <tbody>
+            <tr>
+            <td rowspan="8">1</td>
+            <td rowspan="4">kerala</td>
+            <td rowspan="2">cochin</td>
+            <td>new street</td>
+            <td>100</td>
+            <td>200</td>
+            <td>6</td>
+            </tr>
+            <tr>
+                <td>main street</td>
+                <td>400</td>
+                <td>100</td>
+                <td>5</td>
+            </tr>
+            <tr> 
+                <td rowspan="2">Trivandpurma</td>
+                <td>grand street</td>
+                <td>500</td>
+                <td>300</td>
+                <td>7</td>
+            </tr>
+            <tr> 
+                <td>TVK</td>
+                <td>600</td>
+                <td>100</td>
+                <td>8</td>
+            </tr>
+            <tr> 
+                <td rowspan="4">Maharashtra</td>
+                <td rowspan="2">Mumbai</td>
+                <td>Gateway</td>
+                <td>700</td>
+                <td>100</td>
+                <td>2</td>
+            </tr>
+            <tr> 
+                <td>Marine</td>
+                <td>800</td>
+                <td>200</td>
+                <td>3</td>
+            </tr>
+            <tr>
+                <td rowspan="2">Pune</td>
+                <td>Shivaji nagar</td>
+                <td>900</td>
+                <td>300</td>
+                <td>4</td>
+            </tr>
+            <tr>
+                <td>PCMC</td>
+                <td>1000</td>
+                <td>400</td>
+                <td>5</td>
+            </tr>
+            <tr>
+                <td rowspan="2">2</td>
+                <td rowspan="2">Akaska</td>
+                <td rowspan="2">Alaska city</td>
+                <td>New street</td>
+                <td>200</td>
+                <td>300</td>
+                <td>6</td>
+            </tr>
+            <tr>
+                <td>main street</td>
+                <td>400</td>
+                <td>100</td>
+                <td>5</td>
+            </tr>
+        </tbody>
+    </table>
+
+
+
+        <table border="1">
+        <thead>
+            <th rowspan="3">Day</th>
+            <th colspan="5">Seminar</th>
+                <tr>
+                    <th colspan="2">schedule</th>
+                    <th rowspan="2" colspan="2">topic</th>  
+                    <tr>
+                    <th>begin</th>
+                    <th>end</th>
+                    </tr>
+                </tr>
+        </thead>
+        <tbody>
+            <tr>
+                <td rowspan="2">Monday</td>
+                <td rowspan="2">8.00</td>
+                <td rowspan="2">5.00</td>
+                <td>xml</td>
+            </tr>
+            <tr> 
+                <td>java</td>
+            </tr>
+
+            <tr>
+                <td rowspan="3">Tuesday</td>
+                <td>8.00</td>
+                <td>11.00</td>
+                <td rowspan="2">Python</td>
+                <tr>
+                <td>11.00</td>
+                <td>2.00</td>
+                </tr>
+                <tr>
+                    <td>2.00</td>
+                    <td>5.00</td>
+                    <td>DBMS</td>
+                </tr>
+            </tr>
+            <tr>
+                <td>wed</td>
+                <td>8.00</td>
+                <td>12.00</td>
+                <td>css</td>
+            </tr>
+        </tbody>
+    </table>
+</body>
+</html>
